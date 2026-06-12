@@ -1,9 +1,41 @@
-import example.pepita
+import flotaRodados.*
 
-describe "group of tests for pepita" {
+describe "group of tests for flota de rodados - etapa 01" {
 
-  test "pepita has initial energy" {
-    assert.equals(100, pepita.energy())
+// instanciamos 2 dependencias y el objeto cachito
+
+
+  const deportes = new Dependencia(
+    cantEmpleados = 45
+  )
+
+    const deportes = new Dependencia(
+    cantEmpleados = 41
+  )
+
+//utilizo un initialize
+
+  method initialize() {
+    deportes.agregar(cachito)
+    deportes.agregar(new Kwid(conTanqueAdicional = true))
+    deportes.agregar(new Kwid(conTanqueAdicional = true))
+    deportes.agregar(new Kwid(conTanqueAdicional = true))
+    
+
+  deportes.agregar(cachito)
+    
+    cultura.agregar(new Kwid(conTanqueAdicional = true))
+    
+
   }
 
-}
+
+  test "el peso total de la flota de la dependencia deportes es de 6450"{
+    assert.equals(3 * 1300 + 1350 + 1200, deportes.pesoTotalDeLaFlota())
+  }
+
+  test "la dependencia deportes esta bien equipada"{
+    assert.notThat(cultura.estaBienEquipada())
+  }
+
+
